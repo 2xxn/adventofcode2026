@@ -1,0 +1,18 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+
+# Libraries and linker output
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exp
+
+# Debug symbols and incremental build files
+*.pdb
+*.ilk
+*.dSYM/
